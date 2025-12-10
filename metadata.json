@@ -1,0 +1,5 @@
+{
+  "name": "Foreigner Trend Analytics KR",
+  "description": "An analytical dashboard for analyzing trends in foreign residency and crime rates in South Korea (2020-2024), featuring visualization, correlation analysis, clustering, prediction, and AI-driven insights.",
+  "requestFramePermissions": []
+}
